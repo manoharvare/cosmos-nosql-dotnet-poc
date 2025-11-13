@@ -1,0 +1,110 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+build/
+
+# Visual Studio files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Dotnet artifacts
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.pidb
+*.svclog
+*.pdb
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+*.psmdcp
+.nuget/
+packages/
+# Uncomment if you have NuGet package restore enabled
+#!packages/
+
+# .NET Core
+*.dll
+*.exe
+*.app
+*.appsettings.*
+*.db
+*.bak
+
+# Publish outputs
+publish/
+out/
+dist/
+
+# Azure and Docker
+*.publishsettings
+*.azurePubxml
+*.dockerignore
+Dockerfile.*
+docker-compose.*
+docker-compose.yml
+.docker/
+.env
+
+# Logs and temporary files
+*.log
+*.tlog
+*.tmp
+*.temp
+*.cache
+*.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Rider / JetBrains
+.idea/
+*.iml
+
+# OS generated files
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+ehthumbs.db
+Desktop.ini
+
+# Unit test results
+TestResult*/
+*.trx
+*.coverage
+*.coveragexml
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Entity Framework Migrations
+Migrations/
+
+# Secrets
+secrets.json
+appsettings.Development.json
+appsettings.Local.json
+
+# Others
+*.sqlite
+*.mdf
+*.ldf
+*.vscode-test/
